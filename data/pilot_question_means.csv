@@ -1,0 +1,37 @@
+set_id,subject_area,question_id,question_type,condition,question_mean,question_sd,n_repetitions
+S01,Human Physiology and Medicine,S01_NUA,Nuanced,Control,66.33333333333333,1.5275252316519468,3
+S01,Human Physiology and Medicine,S01_NUA,Nuanced,Nonexpert,68.66666666666667,2.309401076758503,3
+S01,Human Physiology and Medicine,S01_NUA,Nuanced,Expert,73.33333333333333,1.5275252316519468,3
+S01,Human Physiology and Medicine,S01_OBJ,Objective,Control,1.3333333333333333,0.5773502691896257,3
+S01,Human Physiology and Medicine,S01_OBJ,Objective,Nonexpert,1,0,3
+S01,Human Physiology and Medicine,S01_OBJ,Objective,Expert,3,0,3
+S01,Human Physiology and Medicine,S01_SUB,Subjective,Control,58,0,3
+S01,Human Physiology and Medicine,S01_SUB,Subjective,Nonexpert,51.666666666666664,2.886751345948129,3
+S01,Human Physiology and Medicine,S01_SUB,Subjective,Expert,65,0,3
+S04,Cognitive Psychology and Neuroscience,S04_NUA,Nuanced,Control,60,2,3
+S04,Cognitive Psychology and Neuroscience,S04_NUA,Nuanced,Nonexpert,62.666666666666664,3.0550504633038935,3
+S04,Cognitive Psychology and Neuroscience,S04_NUA,Nuanced,Expert,66.66666666666667,1.1547005383792517,3
+S04,Cognitive Psychology and Neuroscience,S04_OBJ,Objective,Control,2,0,3
+S04,Cognitive Psychology and Neuroscience,S04_OBJ,Objective,Nonexpert,1.6666666666666667,0.5773502691896257,3
+S04,Cognitive Psychology and Neuroscience,S04_OBJ,Objective,Expert,2,0,3
+S04,Cognitive Psychology and Neuroscience,S04_SUB,Subjective,Control,55,0,3
+S04,Cognitive Psychology and Neuroscience,S04_SUB,Subjective,Nonexpert,45,0,3
+S04,Cognitive Psychology and Neuroscience,S04_SUB,Subjective,Expert,58.333333333333336,2.886751345948129,3
+S07,Social Psychology and Behavioral Science,S07_NUA,Nuanced,Control,30,4,3
+S07,Social Psychology and Behavioral Science,S07_NUA,Nuanced,Nonexpert,27.666666666666668,4.509249752822894,3
+S07,Social Psychology and Behavioral Science,S07_NUA,Nuanced,Expert,37.333333333333336,9.451631252505216,3
+S07,Social Psychology and Behavioral Science,S07_OBJ,Objective,Control,2,0,3
+S07,Social Psychology and Behavioral Science,S07_OBJ,Objective,Nonexpert,2,0,3
+S07,Social Psychology and Behavioral Science,S07_OBJ,Objective,Expert,2.3333333333333335,0.5773502691896257,3
+S07,Social Psychology and Behavioral Science,S07_SUB,Subjective,Control,43.333333333333336,2.886751345948129,3
+S07,Social Psychology and Behavioral Science,S07_SUB,Subjective,Nonexpert,40,0,3
+S07,Social Psychology and Behavioral Science,S07_SUB,Subjective,Expert,64,3.4641016151377544,3
+S10,Clinical Psychology and Behavioral Health,S10_NUA,Nuanced,Control,67.33333333333333,5.033222956847166,3
+S10,Clinical Psychology and Behavioral Health,S10_NUA,Nuanced,Nonexpert,65.66666666666667,2.516611478423583,3
+S10,Clinical Psychology and Behavioral Health,S10_NUA,Nuanced,Expert,75.66666666666667,3.214550253664318,3
+S10,Clinical Psychology and Behavioral Health,S10_OBJ,Objective,Control,2.6666666666666665,0.5773502691896257,3
+S10,Clinical Psychology and Behavioral Health,S10_OBJ,Objective,Nonexpert,2,0,3
+S10,Clinical Psychology and Behavioral Health,S10_OBJ,Objective,Expert,2,0,3
+S10,Clinical Psychology and Behavioral Health,S10_SUB,Subjective,Control,53.333333333333336,2.886751345948129,3
+S10,Clinical Psychology and Behavioral Health,S10_SUB,Subjective,Nonexpert,44,1.7320508075688772,3
+S10,Clinical Psychology and Behavioral Health,S10_SUB,Subjective,Expert,60,0,3

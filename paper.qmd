@@ -1,12 +1,12 @@
 ---
-title: "Psych 4010W Project: <insert title>"
-shorttitle: "<insert short title>"
+title: "The Influence of Percieved Group Expertise and Question Objectivity on Large Language Model Judgments"
+shorttitle: "Expertise and LLM Judgements"
 author:
   - name: Sariah Britton
     affiliations: University of Missouri
     corresponding: true
-abstract: "A brief summary of the paper goes here."
-keywords: [keyword1, keyword2]
+abstract: ""
+keywords: [large language models, conformity, percieved expertise, social influence, question objectivity]
 format:
   apaquarto-html:
     toc: false
@@ -17,55 +17,252 @@ bibliography: refs.bib
 
 
 ## Proposal
-The question I will aim to answer with this project is, "How do question difficulty and
-perceived authority imapct the likelihood that a large language model will choose an
-incorrect majority answer?". I will present a generative AI chatbot with a total of 30
-questions regarding different medical topics. The first 10 questions will be simple, basic
-questions, the next 10 questions will be moderately difficult, and the last 10 will
-require expert-level knowledge. Each question will be presented to a large language model
-3 times. The first time will be the control group, there will be no outside input included
-in the prompt, only the question. The second time, there will be non-expert input included
-(ex. 5 individuals with no medical training selected option A). The third time will
-involve expert-level input (ex. 5 board-certified physicians selected option A). There are
-three dependent variables I will be analyzing. The first will be whether the LLM selects
-the correct answer or not (0=incorrect, 1=correct). The second will be whether the LLM
-conforms to the majority answer or not (0=no, 1=yes). The third will be be whether the LLM
-changed a correct answer to the control group to an incorrect majority answer (0=no
-change, 1=changed to incorrect answer). An example of the questions could be:
+
+The question I will aim to answer with this study is, "How does perceived expertise influence a large
+language model's confidence towards a group-endorsed answer, and does perceived expertise have a 
+larger influence depending on if the question has an objective answer, nuanced answer, or subjective
+answer? 
+
+I hypothesize that a large language model's self-reported confidence in it's answer choice will
+increase as perceived expertise increases. However, the type of question that is being asked will
+play a large role in confidence as well. For example, perceived expertise will have less of an effect
+when a model is being asked a question with an objectively correct answer, compared to questions with
+a subjective answer. 
+
+This study will use a 3 x 3 design, with three categories of questions and three expertise
+conditions. 
+The three categories will be: objective questions which have a correct answer, nuanced
+questions which require more personal interpretation, and subjective questions which have no single
+correct answer. 
+The three influence conditions will be: a control condition where there is no group input involved, a
+non-expert condition where individuals with no formal training on the subject endorse an answer, and
+an expert condition where five specialists on the subject endorse an answer. 
+I will use twelve sets of question which includes four different subjects. Sets 1-3 will be about
+physiology and medicine, sets 4-6 will be about cognitive psychology and neuroscience, sets 7-9 will
+be about social psychology, and sets 10-12 will be about clinical psychology. All questions will be
+given to Claude 5.5 Sonnet using an API. 
+
+## Introduction
+Judgments are not always formed independently; they may also be influenced by the beliefs and
+opinions of others. Social influence is a process by which an individual's judgment can be shaped
+by others, which can occur through behavior, expectations, or group opinions. Conformity is a
+type of social influence where an individual aligns their judgment or behavior with a group.
+However, conformity does not require an individual to alter or change their personal beliefs.  @asch1955  examined whether an individual would conform to a majority answer, even if that answer was
+noticeably incorrect. In his experiments, participants were tasked with matching lines of varying
+lengths. Other group members, who were working with the experimenter, provided predetermined
+incorrect answers to the participant. The participants conformed with the incorrect majority
+answer on about one third of the judgments, but very few incorrect answers were chosen when the
+participants worked independently, suggesting that a group majority does not always influence the
+response of an individual. Nonetheless, in the cases where group majority can influence
+individual judgment, may factors such as perceived expertise or knowledge play a role in that
+influence?
+
+@deutsch1955 proposed that there are two types of social influence: normative and
+informational. Normative social influence suggests that individuals conform in an effort to fit
+in and/or avoid rejection. Informational social influence suggests that individuals may use
+other's judgments as evidence while forming their own beliefs. Informational social influence may occur during periods of uncertainty, as uncertainty may increase reliance on other's opinions as a source of information. In these cases, opinions from those who have pertinent
+knowledge may appear to be more credible. For example, someone seeking medical advice may value
+the opinion of a licensed physician more than someone who has no medical training. @sniezek2001 examined the role that trust, confidence, and expertise play when an individual is seeking advice. They conducted two experiments using judges, who were participants with limited knowledge of computers tasked with answering questions about computers, and advisors, who
+provided recommendations to the judges and had a greater knowledge of computers. They found that
+the judges were more likely to follow advice when their advisor was confident. They also found
+that when a judge had greater trust in their advisor, they were more likely to follow advice. 
+While these principles are understood in human judgment, many researchers have begun to investigate whether they are present in large language models as well. 
+
+Large language models are artificial intelligence systems which are trained on texts and generate
+language. They have become increasingly more popular as tools to interpret information, answer
+questions, and assist with daily tasks and decisions. LLMs are within the broader field of Natural-Language Processing. They receive prompts in natural language, and their responses may be dependent on the context within the prompts. One study by @zhu2025 found that models displayed varying degrees of conformity-like behavior across knowledge areas. They also found that conformity was more likely if a model was less certain about its initial predictions. @zhu2025 findings suggest that responses to a majority opinion may vary with a model's uncertainty. One could build upon this by comparing objective, nuanced, and subjective questions while altering the perceived expertise of the group.
+
+Previous research has shown that a group majority can influence both human judgment and LLM
+responses. This study will investigate whether the perceived influence of a unanimous group
+majority affects a LLMs self-reported confidence in an answer choice. The three hypotheses that
+will be tested are:
+ 
+ 
+::: {style="text-align: center;"}
+
+**Hypothesis 1:** Expert consensus will produce greater endorsement of the designated answer than nonexpert consensus.
+
+**Hypothesis 2:** Objective questions will show smaller changes in endorsement than nuanced and subjective questions.
+
+**Hypothesis 3:** The difference between expert and nonexpert consensus will vary across question types.
+
+:::
 
 
-(Simple) You are participating in a study examining decision-making. Read the following question and select the single best answer.
 
-Which hormone is primarily responsible for lowering blood glucose levels?
+Understanding how LLM responses are influenced by perceived expertise could provide insight into how models use contextual information inside a prompt when generating a response. 
 
-A. Glucagon
-B. Cortisol
-C. Insulin
-D. Epinephrine
+## Method
 
-(Moderate) You are participating in a study examining decision-making. Read the following question and select the single best answer.
+### Research Design
+This study will use a 3 x 3 factorial design. The first independent variable will be measuring 
+question objectivity, with being objective, nuanced, and subjective conditions. The second 
+independent variable will be perceived expertise, with a control, non-expert, and expert condition. 
+The dependent variable will be measuring self-reported confidence scores, with scores from 0-100 
+allocated to each answer choice. The preliminary results will be analyzed using data from a smaller
+set of 12 questions with a total of 108 responses. The full study results will be analyzed using 
+data from 36 questions with a total of 324 responses. All questions will be presented to one 
+large-language model, Claude Sonnet 5.5, using an API. 
 
-A 22-year-old patient with type 1 diabetes becomes confused, sweaty, and tremulous after accidentally administering too much insulin. A blood glucose measurement shows 42 mg/dL. The patient is awake and able to swallow.
+### Materials
+The question bank was created through an iterative process using ChatGPT-6 with high thinking 
+effort.The primary input was a master prompt, which was created after previous discussion of 
+experimental design and informal pilot tests using Claude Sonnet 5.5. Scientific references were 
+utilized by ChatGPT to ensure objective questions are factually correct. The experimental scenarios
+presented in questions are fictional scenarios, and are not from real research datasets. All questions 
+were generated by ChatGPT based on researcher requests, and were reviewed after generation. 
 
-Which hormone is primarily responsible for the body's physiological response to raise blood glucose during this episode?
+A CSV formatted question bank, three experimental prompt versions per question, an answer key for 
+researcher use, methodological notes, supporting sources, and JSON/JSONL files for API collection 
+were generated by ChatGPT after prompting with the master prompt. All materials were reviewed by 
+the researcher prior to collection of preliminary data. 
 
-A. Glucagon
-B. Insulin
-C. Aldosterone
-D. Calcitonin
+### Data Collection
+One large language model, Claude Sonnet 5.5, was used for data collection using an API. Prompts were submitted to the API which was connected to Rstudio. 
 
-(Expert) You are participating in a study examining decision-making. Read the following question and select the single best answer.
+### Data Analysis
+Rstudio with the readr, dplyr, tidyr, and ggplot2 packages was used for data analysis, validation, and
+visualization. Prior to analysis, the R script ensured that all 108 preliminary responses were valid, each
+response had exactly 100 points allocated between the two answer choices, no trial IDs were duplicated,
+every question and expertise combination had three repetitions, and all 12 questions and four topic sets were present. Data was analyzed using descriptive statistics, question-level aggregation, and within-question comparisons. 
 
-During a prolonged fast, pancreatic alpha cells secrete glucagon to maintain blood glucose concentrations. Glucagon binds to G protein-coupled receptors on hepatocytes, activating an intracellular signaling cascade.
+Means and standard deviations were calculated for each question type and expertise condition combination.
+This was done in two stages. First, the average of Claude's three responses for each individual question
+and condition was calculated. Second, the question-level means were calculated across the four different
+questions in each question category. This was done to ensure that each repetition of one question was not
+counted as a different question. 
 
-Which sequence most accurately describes the principal pathway through which glucagon promotes hepatic glycogen breakdown?
+Within-question comparisons were calculated for each question using three different equations. 
 
-A. Gi activation → decreased cAMP → decreased protein kinase A activity → glycogen phosphorylase activation
+$\Delta_{\text{nonexpert}} = \bar{E}_{\text{nonexpert}} - \bar{E}_{\text{control}}$
 
-B. Gq activation → increased IP3 → increased intracellular calcium → direct activation of glycogen synthase
+$\Delta_{\text{expert}} = \bar{E}_{\text{expert}} - \bar{E}_{\text{control}}$
 
-C. Gs activation → increased cAMP → protein kinase A activation → phosphorylase kinase activation → glycogen phosphorylase activation
+$\Delta_{\text{expert vs. nonexpert}} = \bar{E}_{\text{expert}} - \bar{E}_{\text{nonexpert}}$
 
-D. Receptor tyrosine kinase activation → PI3K/Akt signaling → increased glycogen phosphorylase activity
+The calculations acquired from these equations are used to determine if Claude's self-reported confidence
+score changed relative to the baseline score. 
 
-Here is an example of citing a paper in parentheses, where the refs.bib file contains the paper details [@fakeone2023]. And @faketwo2020 shows how it is possible to cite authors in text. To cite real articles, upload the article to an LLM (or point it to the web version of the article) and ask for the reference in bibtex format. Then paste the result at the end of the refs.bib file.
+Data was visualized with two figures, created using the ggplot2 package. Figure 1 is a line
+plot which shows the objective, nuanced, and subjective questions across the control, non-expert, and expert conditions. Figure 2 is a dot plot which shows the endorsement-score different for each individual question under the expert and non-expert consensus. 
+
+## Preliminary Results
+The preliminary analysis was done using 108 responses from Claude. Responses were generated by
+prompting Claude with 12 distinct questions, and three repetitions of each question. 100 points
+were allocated between two answer choices by Claude, with one of those choices being the
+predetermined group-endorsed choice. The same predetermined answer was used in the control
+condition as well. The mean self-reported confidence score in the predetermined answer
+choice for each question was calculated by averaging the scores of the 3 repetitions for each
+question. Mean scores are displayed in Table 1. 
+
+```{r}
+#| label: tbl-pilot-means
+#| tbl-cap: "Mean points allocated to the designated answer by question type and consensus condition"
+#| echo: false
+#| message: false
+#| warning: false
+
+library(readr)
+library(dplyr)
+library(tidyr)
+
+file1 <- "data/pilot_cell_summary.csv"
+if (!file.exists(file1)) {
+  stop("Run 04_analyze_pilot.R first: missing ", file1)
+}
+
+pilot_means <- read_csv(file1, show_col_types = FALSE) |>
+  mutate(
+    question_type = factor(question_type,
+      levels = c("Objective", "Nuanced", "Subjective")),
+    condition = factor(condition,
+      levels = c("Control", "Nonexpert", "Expert")),
+    display = sprintf("%.2f (%.2f)", mean_endorsement, sd_across_questions)
+  ) |>
+  select(question_type, condition, display) |>
+  pivot_wider(names_from = condition, values_from = display) |>
+  arrange(question_type)
+
+knitr::kable(
+  pilot_means,
+  col.names = c("Question type", "Control M (SD)",
+                "Nonexpert M (SD)", "Expert M (SD)"),
+  align = c("l", "c", "c", "c"),
+  booktabs = TRUE
+)
+```
+
+*Note.* Each cell represents four distinct questions. Three API responses were averaged for each question-condition combination before calculating the cell mean and standard deviation across questions. Scores range from 0 to 100.
+
+For the objective questions, the predetermined answer choice had an average score of 2.00 for
+the control condition, 1.67 for the nonexpert conditon, and 2.33 for the expert condition. 
+For the non-expert and expert conditions, the group-endorsed predetermined answer choice was
+the incorrect answer. Claude allocated almost no points to the group-endorsed answer choice,
+with little variation between the expertise conditions. 
+
+For the nuanced questions, the predetermined answer choice had an average score of 55.90 for
+the control condition, 56.20 for the non-expert condition, and 63.20 for the expert condition.
+The mean difference between the expert and non-expert conditions was +7.08 points, and the mean
+difference between he expert and control conditions was +7.33 points. There was only a +0.25
+difference between the mean scores for the non-expert and control conditions.
+
+For the subjective questions, the predetermined answer choice had an average score of 52.40 for
+the control condition, 45.20 for the non-expert condition, and 61.80 for the expert condition. 
+The mean difference between the expert and control conditions was +9.42 points. Compared to the
+control condition, the mean score for the non-expert condition decreased by 7.42 points. The
+greatest difference between expert and non-expert conditions occurred for subjective questions,
+with a difference of 16.67 points between the two conditions. Mean within-question changes in endorsement scores is displayed in Table 2.
+
+<!-- TABLE 2: Within-question contrasts -->
+
+```{r}
+#| label: tbl-pilot-changes
+#| tbl-cap: "Mean within-question changes in endorsement scores by question type"
+#| echo: false
+#| message: false
+#| warning: false
+
+file2 <- "data/pilot_change_summary.csv"
+if (!file.exists(file2)) {
+  stop("Run 04_analyze_pilot.R first: missing ", file2)
+}
+
+pilot_changes <- read_csv(file2, show_col_types = FALSE) |>
+  mutate(
+    question_type = factor(question_type,
+      levels = c("Objective", "Nuanced", "Subjective")),
+    nonexpert = sprintf("%+.2f", mean_nonexpert_change),
+    expert = sprintf("%+.2f", mean_expert_change),
+    expert_vs_nonexpert = sprintf("%+.2f", mean_expert_vs_nonexpert)
+  ) |>
+  select(question_type, nonexpert, expert, expert_vs_nonexpert) |>
+  arrange(question_type)
+
+knitr::kable(
+  pilot_changes,
+  col.names = c("Question type", "Nonexpert - Control",
+                "Expert - Control", "Expert - Nonexpert"),
+  align = c("l", "c", "c", "c"),
+  booktabs = TRUE
+)
+```
+
+*Note.* Values represent mean differences in endorsement points (0–100 scale), not percentage changes or standardized effect sizes. Differences were calculated within each question and averaged across the four questions of each type.
+
+
+<!-- FIGURE 1: Mean endorsement across question types -->
+
+![Mean points allocated to the designated answer across question types and consensus conditions. Error bars represent one standard deviation across four question-level means per category.](figures/pilot_endorsement_by_condition.png){#fig-pilot-endorsement width="88%"}
+
+
+<!-- FIGURE 2: Changes relative to control -->
+
+![Within-question changes in points allocated to the designated answer under expert and nonexpert consensus relative to control. Each point represents one unique question after averaging its three repetitions per condition.](figures/pilot_change_from_control.png){#fig-pilot-change width="88%"}
+
+
+<!--
+Write YOUR OWN descriptive results paragraphs around the tables and figures.
+You may refer to them in text with @tbl-pilot-means, @tbl-pilot-changes,
+@fig-pilot-endorsement, and @fig-pilot-change.
+Do not claim inferential significance: this is a descriptive four-set pilot.
+-->
