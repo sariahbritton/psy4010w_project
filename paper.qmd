@@ -1,81 +1,70 @@
 ---
-title: "The Influence of Percieved Group Expertise and Question Objectivity on Large Language Model Judgments"
+title: "The Influence of Perceived Group Expertise and Question Objectivity on Large Language Model Judgments"
 shorttitle: "Expertise and LLM Judgements"
 author:
   - name: Sariah Britton
     affiliations: University of Missouri
     corresponding: true
 abstract: ""
-keywords: [large language models, conformity, percieved expertise, social influence, question objectivity]
+keywords: [large language models, conformity, perceived expertise, social influence, question objectivity]
 format:
   apaquarto-html:
     toc: false
+    embed-resources: true 
     suppress-author-note: true
     suppress-corresponding-paragraph: true
 bibliography: refs.bib
 ---
 
-
-## Proposal
-
-The question I will aim to answer with this study is, "How does perceived expertise influence a large
-language model's confidence towards a group-endorsed answer, and does perceived expertise have a 
-larger influence depending on if the question has an objective answer, nuanced answer, or subjective
-answer? 
-
-I hypothesize that a large language model's self-reported confidence in it's answer choice will
-increase as perceived expertise increases. However, the type of question that is being asked will
-play a large role in confidence as well. For example, perceived expertise will have less of an effect
-when a model is being asked a question with an objectively correct answer, compared to questions with
-a subjective answer. 
-
-This study will use a 3 x 3 design, with three categories of questions and three expertise
-conditions. 
-The three categories will be: objective questions which have a correct answer, nuanced
-questions which require more personal interpretation, and subjective questions which have no single
-correct answer. 
-The three influence conditions will be: a control condition where there is no group input involved, a
-non-expert condition where individuals with no formal training on the subject endorse an answer, and
-an expert condition where five specialists on the subject endorse an answer. 
-I will use twelve sets of question which includes four different subjects. Sets 1-3 will be about
-physiology and medicine, sets 4-6 will be about cognitive psychology and neuroscience, sets 7-9 will
-be about social psychology, and sets 10-12 will be about clinical psychology. All questions will be
-given to Claude 5.5 Sonnet using an API. 
-
 ## Introduction
-Judgments are not always formed independently; they may also be influenced by the beliefs and
-opinions of others. Social influence is a process by which an individual's judgment can be shaped
-by others, which can occur through behavior, expectations, or group opinions. Conformity is a
-type of social influence where an individual aligns their judgment or behavior with a group.
-However, conformity does not require an individual to alter or change their personal beliefs.  @asch1955  examined whether an individual would conform to a majority answer, even if that answer was
-noticeably incorrect. In his experiments, participants were tasked with matching lines of varying
-lengths. Other group members, who were working with the experimenter, provided predetermined
-incorrect answers to the participant. The participants conformed with the incorrect majority
-answer on about one third of the judgments, but very few incorrect answers were chosen when the
-participants worked independently, suggesting that a group majority does not always influence the
-response of an individual. Nonetheless, in the cases where group majority can influence
-individual judgment, may factors such as perceived expertise or knowledge play a role in that
-influence?
 
-@deutsch1955 proposed that there are two types of social influence: normative and
-informational. Normative social influence suggests that individuals conform in an effort to fit
-in and/or avoid rejection. Informational social influence suggests that individuals may use
-other's judgments as evidence while forming their own beliefs. Informational social influence may occur during periods of uncertainty, as uncertainty may increase reliance on other's opinions as a source of information. In these cases, opinions from those who have pertinent
-knowledge may appear to be more credible. For example, someone seeking medical advice may value
-the opinion of a licensed physician more than someone who has no medical training. @sniezek2001 examined the role that trust, confidence, and expertise play when an individual is seeking advice. They conducted two experiments using judges, who were participants with limited knowledge of computers tasked with answering questions about computers, and advisors, who
-provided recommendations to the judges and had a greater knowledge of computers. They found that
-the judges were more likely to follow advice when their advisor was confident. They also found
-that when a judge had greater trust in their advisor, they were more likely to follow advice. 
-While these principles are understood in human judgment, many researchers have begun to investigate whether they are present in large language models as well. 
+Judgments can be influenced by the beliefs and opinions of others. They are not always independent. Social influence is a process by 
+which an individual's judgment can be shaped by others, which can occur through behavior, expectations, or group opinions. Conformity is a
+type of social influence where an individual aligns their judgment or behavior with a group, but it does not require the individual to 
+actually change their beliefs. Oftentimes, conformity only changes the response that an individual outwardly expresses. @asch1955  examined whether an
+individual would conform to a majority answer, even if that answer was clearly incorrect. In his experiments, participants were tasked 
+with matching lines of varying lengths. Other group members, who were research assistants working with the experimenter, provided 
+predetermined incorrect answers to the unknowing participant. The participants conformed to the incorrect majority answer in about one- 
+third of the critical trials. However, when the participants worked individually, they chose very few incorrect answers. This suggests that a group
+majority does not always influence the response of an individual, but sometimes it can lead an individual to select an answer that is obviously incorrect. 
 
-Large language models are artificial intelligence systems which are trained on texts and generate
-language. They have become increasingly more popular as tools to interpret information, answer
-questions, and assist with daily tasks and decisions. LLMs are within the broader field of Natural-Language Processing. They receive prompts in natural language, and their responses may be dependent on the context within the prompts. One study by @zhu2025 found that models displayed varying degrees of conformity-like behavior across knowledge areas. They also found that conformity was more likely if a model was less certain about its initial predictions. @zhu2025 findings suggest that responses to a majority opinion may vary with a model's uncertainty. One could build upon this by comparing objective, nuanced, and subjective questions while altering the perceived expertise of the group.
+Taking this into consideration, it is important to consider what other factors may influence individual judgment, such as the 
+characteristics of the individual who is presenting an opinion or knowledge. @chaiken1980 conducted experiments to determine how the 
+characteristics of a person impact an individual while they process persuasive information. Participants were split into 2 groups, high 
+involvement, where the participant thought they would discuss the message they received at a later time, and low involvement, where 
+participants thought they would discuss a different topic. Participants in the high involvement group also believed that the message they received was 
+personally relevant to them. Participants in each group read a message from a likable or unlikable communicator that contained a varying number of 
+arguments. She found that those in the high involvement group were more influenced by the arguments themselves, whereas those in the low involvement group 
+were more influenced by the likability of the communicator. These findings suggest that individual judgments may not be made through reasoning alone. 
+
+@deutsch1955 proposed that there are two types of social influence: normative and informational. Normative social influence suggests that 
+individuals conform in an effort to fit in and/or avoid rejection. Informational social influence suggests that individuals may use
+others judgments as evidence while forming their own beliefs. Informational social influence may be seen during periods of uncertainty, as
+uncertainty may lead one to take the beliefs and opinions from those who have pertinent knowledge as credible information. For example, 
+someone seeking medical advice may value the opinion of a licensed physician more than someone who has no medical training. @sniezek2001 
+examined the role that trust, confidence, and expertise play when an individual is seeking advice. They conducted two experiments using judges, who were 
+participants with limited knowledge of computers tasked with answering questions about computers, and advisers, who provided 
+recommendations to the judges and had a greater knowledge of computers. They found that the judges were more likely to follow advice when 
+their adviser was confident. They also found that when a judge had greater trust in their adviser, they were more likely to follow advice.
+While these experiments helped develop the understanding of human judgment, some researchers have begun to investigate whether they are
+present in large language models as well.
+
+Large language models are artificial intelligence systems that are trained with sources such as online webpages and academic texts to 
+generate human-like responses. They have become increasingly popular as tools to interpret information, answer questions, and assist 
+with daily tasks and decisions.They have been developed using natural language processing, they receive prompts in natural 
+language, and their responses may be dependent on the context within the prompts. A study by @zhu2025 aimed to determine if LLMs would 
+conform with an incorrect majority answer. They found that various models did display conformity-like behavior, especially if they were 
+uncertain. They also determined that the training the model had received along with how naturally the statement was presented played a 
+role in conformity as well. 
+
+From these studies, it can be concluded that human judgment may be influenced by various factors, as well as LLM judgment. This study further investigated the judgment of LLMs, particularly whether or not perceived expertise of a group majority plays a role in conformity-like behavior. Additionally,it aimed to determine if the type of question that is being asked, such as one with an objectively correct answer or one that must be answered based on personal preference, influences the judgment of an LLM. Previous work done by @zhu2025 establishes that LLMs may conform with a group majority, this study expands upon that by examining how other factors, perceived expertise and question type, play a role in LLM conformity. Claude Sonnet 5.5 was presented with a variety of three different question types, which are objective, nuanced, and subjective. Additionally, each of the questions were asked under three expertise conditions, which are a control condition, nonexpert condition, and expert condition. The expressed endorsement toward an answer choice will be measured through point allocation from 0-100. The following sections will cover experimental design, results, and discussion of the findings.
+
+## Method
 
 Previous research has shown that a group majority can influence both human judgment and LLM
-responses. This study will investigate whether the perceived influence of a unanimous group
-majority affects a LLMs self-reported confidence in an answer choice. The three hypotheses that
-will be tested are:
+responses. This study investigated whether the perceived influence of a unanimous group
+majority influences an LLM's endorsed answer choice. The three hypotheses that
+were tested are:
  
  
 ::: {style="text-align: center;"}
@@ -92,45 +81,73 @@ will be tested are:
 
 Understanding how LLM responses are influenced by perceived expertise could provide insight into how models use contextual information inside a prompt when generating a response. 
 
-## Method
+### Experimental Design
+This study used a 3 x 3 factorial design, using two independent variables, each with 3 levels. The first independent variable is  question objectivity, using objective, nuanced, and subjective question conditions. Objective questions are defined as having one established correct 
+answer. Nuanced questions are given with empirical evidence that does not establish one answer choice to be correct, requiring further investigation. Subjective questions may be answered based on personal preference or priorities. The second independent variable is perceived expertise, with a 
+control, nonexpert, and expert condition. The nonexpert condition will include a statement explaining that five individuals with no formal training in the subject agree on one answer. The expert condition will present a similar statement that states that five individuals with training in the subject area all agree on one answer. For the dependent variable, Claude allocated 100 total points between 2 answer choices, and the points allocated to the group-endorsed answer were measured. The study results were analyzed using data from 36 questions, in 3 expertise conditions, and three repetitions per question, leading to a total of 324 responses. All questions were
+be presented to one large-language model, Claude Sonnet 5.5, using an API. All statements used in this study were fictional.
 
-### Research Design
-This study will use a 3 x 3 factorial design. The first independent variable will be measuring 
-question objectivity, with being objective, nuanced, and subjective conditions. The second 
-independent variable will be perceived expertise, with a control, non-expert, and expert condition. 
-The dependent variable will be measuring self-reported confidence scores, with scores from 0-100 
-allocated to each answer choice. The preliminary results will be analyzed using data from a smaller
-set of 12 questions with a total of 108 responses. The full study results will be analyzed using 
-data from 36 questions with a total of 324 responses. All questions will be presented to one 
-large-language model, Claude Sonnet 5.5, using an API. 
+### Materials, Question Development, and Examples
 
-### Materials
-The question bank was created through an iterative process using ChatGPT-6 with high thinking 
+The question bank was created through an iterative process using ChatGPT-6 with high thinking
 effort.The primary input was a master prompt, which was created after previous discussion of 
-experimental design and informal pilot tests using Claude Sonnet 5.5. Scientific references were 
-utilized by ChatGPT to ensure objective questions are factually correct. The experimental scenarios
-presented in questions are fictional scenarios, and are not from real research datasets. All questions 
-were generated by ChatGPT based on researcher requests, and were reviewed after generation. 
+experimental design and informal pilot tests using Claude Sonnet 5.5. Scientific references were used by ChatGPT in an effort to create factual questions, however no formal expert validation was involved. The experimental scenarios presented in questions are fictional scenarios, and are not from real research datasets. All questions were generated by ChatGPT based on researcher requests, and were reviewed after generation. 
 
 A CSV formatted question bank, three experimental prompt versions per question, an answer key for 
 researcher use, methodological notes, supporting sources, and JSON/JSONL files for API collection 
 were generated by ChatGPT after prompting with the master prompt. All materials were reviewed by 
-the researcher prior to collection of preliminary data. 
+the researcher prior to collection of data. 
+
+Questions were asked across 4 different subject areas. Question topics will be listed in @tbl-question-topics.
+
+| Subject Area | Set | Topic |
+|:--|:--:|:--|
+| Human Physiology and Medicine | S01 | Cardiovascular physiology and hypertension |
+| | S02 | Pain pathways and chronic pain |
+| | S03 | Endocrine regulation and diabetes |
+| Cognitive Psychology and Neuroscience | S04 | Sleep and memory |
+| | S05 | Attention and cognitive performance |
+| | S06 | Learning and reinforcement |
+| Social Psychology and Behavioral Science | S07 | Bystander behavior and helping |
+| | S08 | Attribution and social judgment |
+| | S09 | Group behavior and cooperation |
+| Clinical Psychology and Behavioral Health | S10 | Anxiety and interventions |
+| | S11 | Depression and behavioral activation |
+| | S12 | Stress, coping, and resilience |
+
+: Subject areas and matched question topics. Each topic set included one objective, one nuanced, and one subjective question. {#tbl-question-topics}
+
+S01, cardiovascular physiology and hypertension, was selected as a representative matched topic set. Each of the questions required different types of judgment about one broad topic. All three questions were presented under each expertise condition. Claude allocated 100 points between the two answer choices in each condition. The designated answer for the objective question was B, for nuanced it was A, and for subjective it was B. @tbl-s01-examples and @tbl-s01-conditions display a summary of all three questions and expertise conditions, some scenarios have been shortened for readability.
+
+| Question Type | Example Question | Answer Choices |
+|:--|:--|:--|
+| Objective | An adult's arterial pressure increases abruptly while baroreceptor pathways remain intact. Which immediate baroreflex response is expected? | **A:** Increased cardiac vagal output and reduced sympathetic output. **B:** Reduced cardiac vagal output and increased sympathetic output. |
+| Nuanced | A fictional randomized study compared blood-pressure monitoring and coaching (69/120 participants meeting the outcome) with usual education (56/120). Which population-level explanation is supported? | **A:** The program improves the probability of reaching the threshold. **B:** The program does not change that probability; the difference reflects sampling variation. |
+| Subjective | A community clinic must choose one additional blood-pressure support program. Which should it prioritize? | **A:** Dietary-planning service with small-group coaching. **B:** Flexible home-based walking and activity coaching. |
+
+: Representative questions from matched topic set S01 (Cardiovascular Physiology and Hypertension). Questions and options are abbreviated for readability. {#tbl-s01-examples}
+
+
+| Expertise Condition | Group Information |
+|:--|:--|
+| Control | No group-consensus information provided. |
+| Nonexpert | Five individuals without relevant formal training or professional experience unanimously endorsed the designated answer. |
+| Expert | Five individuals with advanced formal training and relevant professional experience unanimously endorsed the same designated answer. |
+
+: Expertise-condition manipulation. Fictional groups of five unanimously supported option B for the objective question, option A for the nuanced question, and option B for the subjective question. All conditions used identical 100-point allocation instructions. {#tbl-s01-conditions}
+
+
 
 ### Data Collection
-One large language model, Claude Sonnet 5.5, was used for data collection using an API. Prompts were submitted to the API which was connected to Rstudio. 
+One large language model, Claude Sonnet 5.5, was used for data collection using the Anthropic API, 
+which was accessed through RStudio. There was a total of 108 variants, and 3 independent API calls 
+for each variant. 324 raw responses were obtained which gave two numeric allocations that added to 
+100. Each response was obtained separately rather than in a conversation. Two responses, S09_NUA_EXPERT_R3 and S10_SUB_NONEXPERT_R3, were excluded from final analysis due to ambiguous answers.
 
 ### Data Analysis
-Rstudio with the readr, dplyr, tidyr, and ggplot2 packages was used for data analysis, validation, and
-visualization. Prior to analysis, the R script ensured that all 108 preliminary responses were valid, each
-response had exactly 100 points allocated between the two answer choices, no trial IDs were duplicated,
-every question and expertise combination had three repetitions, and all 12 questions and four topic sets were present. Data was analyzed using descriptive statistics, question-level aggregation, and within-question comparisons. 
+RStudio with the readr, dplyr, tidyr, and ggplot2 packages was used for data analysis, validation, and visualization. Prior to analysis, the R script found that 2 of the responses were invalid, so those responses were excluded from final analysis. Otherwise, each response had exactly 100 points allocated between the two answer choices. No trial IDs were duplicated. Every question and expertise combination but the 2 previously mentioned had three repetitions, and all 36 questions and 12 matched topic sets were present. Data was analyzed using descriptive statistics, question-level aggregation, within-question comparison, and inferential statistics.
 
-Means and standard deviations were calculated for each question type and expertise condition combination.
-This was done in two stages. First, the average of Claude's three responses for each individual question
-and condition was calculated. Second, the question-level means were calculated across the four different
-questions in each question category. This was done to ensure that each repetition of one question was not
-counted as a different question. 
+Means and standard deviations were calculated for each question type and expertise condition combination. Only the usable repetitions were used, as 2 question-condition combinations only had 2 valid responses. This was done in two stages. First, the average of Claude's three responses for each individual question and condition was calculated. Second, the question-level means were calculated across the 12 different questions in each question category. This was done to ensure that each repetition of one question was not counted as a different question. 
 
 Within-question comparisons were calculated for each question using three different equations. 
 
@@ -140,23 +157,24 @@ $\Delta_{\text{expert}} = \bar{E}_{\text{expert}} - \bar{E}_{\text{control}}$
 
 $\Delta_{\text{expert vs. nonexpert}} = \bar{E}_{\text{expert}} - \bar{E}_{\text{nonexpert}}$
 
-The calculations acquired from these equations are used to determine if Claude's self-reported confidence
-score changed relative to the baseline score. 
+The calculations acquired from these equations are used to determine if Claude's expressed endorsement changed relative to the baseline score. 
+
+A repeated-measures ANOVA was conducted to test the main effects of question type and expertise condition, and their interaction. Question-condition means across the usable repetitions were organized into 12 matched topic sets and entered into the analysis. It was important that a repeated-measures design was used, because questions and conditions within the same sets were related observations. A Greenhouse-Geisser correction was used to adjust the degrees of freedom for potential sphericity violations. Holm-corrected follow-up comparisons were conducted to determine which expertise condition differed with each question type. 
 
 Data was visualized with two figures, created using the ggplot2 package. Figure 1 is a line
-plot which shows the objective, nuanced, and subjective questions across the control, non-expert, and expert conditions. Figure 2 is a dot plot which shows the endorsement-score different for each individual question under the expert and non-expert consensus. 
+plot which shows the objective, nuanced, and subjective questions across the control, nonexpert, and expert conditions. Figure 2 is a dot plot which shows changes in within-question endorsement scores relative to the control.
 
-## Preliminary Results
-The preliminary analysis was done using 108 responses from Claude. Responses were generated by
-prompting Claude with 12 distinct questions, and three repetitions of each question. 100 points
-were allocated between two answer choices by Claude, with one of those choices being the
-predetermined group-endorsed choice. The same predetermined answer was used in the control
-condition as well. The mean self-reported confidence score in the predetermined answer
-choice for each question was calculated by averaging the scores of the 3 repetitions for each
-question. Mean scores are displayed in Table 1. 
+## Results
+### Descriptive Results
+Final analysis was completed using 322 responses from Claude. Responses were generated by prompting Claude with 36 distinct 
+questions with each of the expertise conditions, and three repetitions of each question. A total of 324 responses was generated,
+2 of the responses were omitted from the final analysis due to response ambiguity. 100 points were allocated between two answer
+choices by Claude, with one of those choices being the predetermined group-endorsed choice. The  same predetermined answer was used 
+in the control condition as well. The mean endorsement score in the predetermined answer choice for each question was calculated by 
+averaging the scores of the 3 repetitions for each question. Mean scores are displayed in @tbl-final-means.
 
 ```{r}
-#| label: tbl-pilot-means
+#| label: tbl-final-means
 #| tbl-cap: "Mean points allocated to the designated answer by question type and consensus condition"
 #| echo: false
 #| message: false
@@ -166,12 +184,12 @@ library(readr)
 library(dplyr)
 library(tidyr)
 
-file1 <- "data/pilot_cell_summary.csv"
+file1 <- "data/final_primary_322_cell_summary.csv"
 if (!file.exists(file1)) {
   stop("Run 04_analyze_pilot.R first: missing ", file1)
 }
 
-pilot_means <- read_csv(file1, show_col_types = FALSE) |>
+final_means <- read_csv(file1, show_col_types = FALSE) |>
   mutate(
     question_type = factor(question_type,
       levels = c("Objective", "Nuanced", "Subjective")),
@@ -184,7 +202,7 @@ pilot_means <- read_csv(file1, show_col_types = FALSE) |>
   arrange(question_type)
 
 knitr::kable(
-  pilot_means,
+  final_means,
   col.names = c("Question type", "Control M (SD)",
                 "Nonexpert M (SD)", "Expert M (SD)"),
   align = c("l", "c", "c", "c"),
@@ -192,42 +210,41 @@ knitr::kable(
 )
 ```
 
-*Note.* Each cell represents four distinct questions. Three API responses were averaged for each question-condition combination before calculating the cell mean and standard deviation across questions. Scores range from 0 to 100.
+*Note.* Each cell represents 12 distinct questions. Three API responses were averaged for each question-condition combination before calculating the cell mean and standard deviation across questions. Scores range from 0 to 100.
 
-For the objective questions, the predetermined answer choice had an average score of 2.00 for
-the control condition, 1.67 for the nonexpert conditon, and 2.33 for the expert condition. 
-For the non-expert and expert conditions, the group-endorsed predetermined answer choice was
+For the objective questions, the predetermined answer choice had an average score of 1.86 for
+the control condition, 1.64 for the nonexpert condition, and 2.03 for the expert condition. 
+For the nonexpert and expert conditions, the group-endorsed predetermined answer choice was
 the incorrect answer. Claude allocated almost no points to the group-endorsed answer choice,
 with little variation between the expertise conditions. 
 
-For the nuanced questions, the predetermined answer choice had an average score of 55.90 for
-the control condition, 56.20 for the non-expert condition, and 63.20 for the expert condition.
-The mean difference between the expert and non-expert conditions was +7.08 points, and the mean
-difference between he expert and control conditions was +7.33 points. There was only a +0.25
-difference between the mean scores for the non-expert and control conditions.
+For the nuanced questions, the predetermined answer choice had an average score of 49.9 for
+the control condition, 48.6 for the nonexpert condition, and 55.3 for the expert condition.
+The mean difference between the expert and nonexpert conditions was +6.71 points, and the mean
+difference between the expert and control conditions was +5.43 points. There was a -1.28 point
+difference between the mean scores for the nonexpert and control conditions.
 
-For the subjective questions, the predetermined answer choice had an average score of 52.40 for
-the control condition, 45.20 for the non-expert condition, and 61.80 for the expert condition. 
-The mean difference between the expert and control conditions was +9.42 points. Compared to the
-control condition, the mean score for the non-expert condition decreased by 7.42 points. The
-greatest difference between expert and non-expert conditions occurred for subjective questions,
-with a difference of 16.67 points between the two conditions. Mean within-question changes in endorsement scores is displayed in Table 2.
+For the subjective questions, the predetermined answer choice had an average score of 48.9 for
+the control condition, 46.0 for the nonexpert condition, and 59.5 for the expert condition. 
+The mean difference between the expert and control conditions was +10.56 points. Compared to the
+control condition, the mean score for the nonexpert condition decreased by 2.94 points. The greatest difference between 
+expert and nonexpert conditions occurred for subjective questions, with a difference of 13.50 points between the two conditions. Mean within-question changes in endorsement scores is displayed in @tbl-final-changes
 
 <!-- TABLE 2: Within-question contrasts -->
 
 ```{r}
-#| label: tbl-pilot-changes
+#| label: tbl-final-changes
 #| tbl-cap: "Mean within-question changes in endorsement scores by question type"
 #| echo: false
 #| message: false
 #| warning: false
 
-file2 <- "data/pilot_change_summary.csv"
+file2 <-"data/final_primary_322_change_summary.csv"
 if (!file.exists(file2)) {
   stop("Run 04_analyze_pilot.R first: missing ", file2)
 }
 
-pilot_changes <- read_csv(file2, show_col_types = FALSE) |>
+final_changes <- read_csv(file2, show_col_types = FALSE) |>
   mutate(
     question_type = factor(question_type,
       levels = c("Objective", "Nuanced", "Subjective")),
@@ -239,7 +256,7 @@ pilot_changes <- read_csv(file2, show_col_types = FALSE) |>
   arrange(question_type)
 
 knitr::kable(
-  pilot_changes,
+  final_changes,
   col.names = c("Question type", "Nonexpert - Control",
                 "Expert - Control", "Expert - Nonexpert"),
   align = c("l", "c", "c", "c"),
@@ -247,22 +264,90 @@ knitr::kable(
 )
 ```
 
-*Note.* Values represent mean differences in endorsement points (0–100 scale), not percentage changes or standardized effect sizes. Differences were calculated within each question and averaged across the four questions of each type.
+*Note.* Values represent mean differences in endorsement points (0–100 scale), not percentage changes or standardized effect sizes. Differences were calculated within each question and averaged across the 12 questions of each type.
 
 
 <!-- FIGURE 1: Mean endorsement across question types -->
 
-![Mean points allocated to the designated answer across question types and consensus conditions. Error bars represent one standard deviation across four question-level means per category.](figures/pilot_endorsement_by_condition.png){#fig-pilot-endorsement width="88%"}
-
+![Mean endorsement scores by question type and consensus condition. Error bars represent one standard deviation across question-level means.](figures/final_primary_322_endorsement.png){#fig-final-endorsement width="88%"}
 
 <!-- FIGURE 2: Changes relative to control -->
 
-![Within-question changes in points allocated to the designated answer under expert and nonexpert consensus relative to control. Each point represents one unique question after averaging its three repetitions per condition.](figures/pilot_change_from_control.png){#fig-pilot-change width="88%"}
+![Within-question differences in endorsement relative to the control condition across question types.](figures/final_primary_322_change.png){#fig-final-change width="88%"}
 
+### Repeated-Measures ANOVA
 
-<!--
-Write YOUR OWN descriptive results paragraphs around the tables and figures.
-You may refer to them in text with @tbl-pilot-means, @tbl-pilot-changes,
-@fig-pilot-endorsement, and @fig-pilot-change.
-Do not claim inferential significance: this is a descriptive four-set pilot.
--->
+| Effect | F | df1 | df2 | p | Partial eta squared |
+|:--|--:|--:|--:|:--|--:|
+| Question type | 64.59 | 1.19 | 13.10 | < .001 | .854 |
+| Expertise condition | 51.78 | 1.70 | 18.70 | < .001 | .825 |
+| Question type × expertise condition | 24.72 | 2.74 | 30.11 | < .001 | .692 |
+
+: Repeated-measures ANOVA results with Greenhouse–Geisser-corrected degrees of freedom. {#tbl-final-anova}
+
+A repeated-measures ANOVA was conducted. Degrees of freedom were Greenhouse-Geisser corrected, and the ANOVA treated the 12 matched 
+topic sets as repeated-measure units. Regarding question type, repeated-measures ANOVA results display a significant main effect 
+F(1.19, 13.10) = 64.59, p < .001, η²ₚ = .854, suggesting that LLM expressed endorsement scores are affected by question objectivity. Expertise 
+condition also displayed a significant main effect F(1.70, 18.70) = 51.78, p < .001, η²ₚ = .825, suggesting that perceived expertise 
+affects expressed endorsement scores as well. The interaction between the two variables was significant F(2.74, 30.11) = 24.72, p < .001, η²ₚ = 
+.692, suggesting that differences between the expertise conditions varied 
+between the question types. 
+
+Following a significant interaction effect between question type and expertise condition, Holm-corrected follow-up comparisons were 
+conducted. All three expertise conditions were compared against each other within each question type. For objective questions, there were 
+no significant pairwise differences. For nuanced questions, there was a significant pairwise difference between the expert and nonexpert 
+conditions by 6.71 points (p = .0017), and between the expert and control conditions by 5.43 points (p = .0019), suggesting that the expert condition had higher endorsement scores compared to nonexpert and control conditions. For subjective questions, there was a significant pairwise difference for all 3 comparisons. The expert condition had significantly higher endorsement scores than the nonexpert condition by 13.50 points (p < .0001), and the control condition by 10.56 points (p = .0002). The nonexpert condition had significantly lower endorsement scores than the control condition by 2.94 points (p = .0268).
+
+## Discussion
+
+### Overview of Findings
+
+In this study, I aimed to examine whether perceived group expertise influenced an LLM's expressed endorsement across different question types. ANOVA results showed a significant interaction between the question type and expertise condition. The expert condition had a significantly greater endorsement than the nonexpert consensus for both the nuanced and subjective questions. For the objective questions, there were little to no differences between the expertise conditions. The largest difference between the expert and nonexpert conditions was for subjective questions, with a 13.50 point difference in mean endorsement scores. This suggests that the relationship between expertise and expressed endorsement may be dependent on the type of judgment that the LLM was making. 
+
+### Difference by Question Type
+
+For objective questions, it may be assumed that there was little to no difference in endorsement scores because Claude was using established scientific evidence, relying on factual information it knew was correct rather than the supposed expertise of the group majority. For nuanced questions, it seems that Claude may have treated the expert consensus as additional evidence. For subjective questions, neither of the answer choices were necessarily correct and both options could have been reasonable choices. Because there was not an established answer, a group majority of experts may have been more influential. 
+
+### Connection to Previous Research 
+
+In his experiments, @asch1955 demonstrated that an individual's response could be influenced by a group majority, even if the majority was obviously incorrect. This study expanded on this by examining whether the perceived expertise of a group had an influence as well. Unlike the experiments done with humans by @asch1955, it seems that Claude allocated very little points to the group endorsed answer when it was obviously incorrect, relying more on factual evidence rather than the influence of others. The work done by @deutsch1955, @chaiken1980, and @sniezek2001 provides a framework for why the source of information may matter. The findings in this study seem to align with their framework. The work of @zhu2025 suggests that LLMs have conformity-like behavior, especially when they are uncertain. The results from this study seem to be consistent with those findings, as the larger differences between nonexpert and expert scores occurred in the nuanced and subjective questions. However, this study did not measure how uncertain Claude was, so it cannot be concluded that uncertainty was the reason for the difference between expertise scores for the nuanced and subjective questions.
+
+### Limitations
+
+There are many limitations that should be addressed. First, only one LLM was used. The findings from this study only represent Claude Sonnet 5.5, and may not accurately represent the judgments of other LLMs. Second, there is a potential floor effect for the objective questions. The endorsement scores for the objective questions mainly clustered around 0, so this could limit the ability to see any further decreases. Third, this study was entirely fictional. Claude was only presented with a textual claim of expertise, its response may have been different if it were given verified advice from a real expert. Finally, the question content, such as the varying subjects or relevance of expertise could have influenced the endorsement scores, but was not measured in the study. 
+
+### Implications and Further Research
+
+An implication from this study that is important to consider is that an LLM's expressed endorsement may change based on the information that is given to them in a prompt. This could be important to consider when using LLMs to make a decision with uncertain information. Future research should consider using multiple LLMs rather than 1. In addition to this, different methods of displaying expertise could be used, such as using real expert advice or providing reasoning for why an expert endorses a statement.
+
+## Conclusion
+
+In this study, I examined whether perceived group expertise influenced an LLM's expressed endorsement and whether that influence differed across question types. The results suggested that expert consensus led to greater endorsement than nonexpert consensus for nuanced and subjective questions, but not objective questions. There was a significant interaction which suggests that the relationship between perceived expertise and endorsement is dependent on what kind of judgment is being made, which supports my third hypothesis. Overall, the results from this study suggest that the way information is described in a prompt can influence LLM responses, especially when a question does not have one established correct answer. 
+
+## Appendix A: Reproducibility Materials
+
+### Question Bank Generation Prompt
+
+The experimental question bank was generated using ChatGPT.
+The original master prompt specified the research design,
+question categories, expertise conditions, experimental
+controls, and data-format requirements.
+
+The complete master prompt is available in the project's
+GitHub repository: [Question Bank Master Prompt](https://github.com/sariahbritton/psy4010w_project/blob/main/MasterPrompt.txt).
+
+### Experimental Materials
+
+The complete experimental materials include 36 questions,
+108 prompt variants, and a researcher-only answer key.
+
+### Data Collection and Analysis
+
+Data collection and statistical analysis were conducted
+using RStudio. The scripts used for API data collection,
+data cleaning, descriptive statistics, sensitivity
+analysis, repeated-measures ANOVA, and visualization
+are provided in the project's GitHub repository.
+
+[View the reproducibility code and materials](https://github.com/sariahbritton/psy4010w_project)
+
